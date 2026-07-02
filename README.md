@@ -17,6 +17,14 @@ Everything runs locally — your session history never leaves your machine beyon
 
 ## Install
 
+With the [skills CLI](https://skills.sh) (works for Claude Code, Cursor, Copilot, and other agents):
+
+```bash
+npx skills add OzTamir/fluid-voice-custom-words-skill
+```
+
+Or manually, for Claude Code:
+
 ```bash
 git clone https://github.com/OzTamir/fluid-voice-custom-words-skill ~/.claude/skills/fluidvoice-custom-words
 ```
