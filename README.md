@@ -23,12 +23,6 @@ With the [skills CLI](https://skills.sh) (works for Claude Code, Cursor, Copilot
 npx skills add OzTamir/fluid-voice-custom-words-skill
 ```
 
-Or manually, for Claude Code:
-
-```bash
-git clone https://github.com/OzTamir/fluid-voice-custom-words-skill ~/.claude/skills/fluidvoice-custom-words
-```
-
 Then in Claude Code:
 
 ```
